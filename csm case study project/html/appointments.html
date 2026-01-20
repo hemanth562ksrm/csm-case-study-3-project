@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Appointments</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="displayAppointments()">
+
+<div class="container">
+  <h2>Book Appointment</h2>
+
+  <select id="doctor">
+    <option value="">Select Doctor</option>
+    <option>Dr. Ravi</option>
+    <option>Dr. Anjali</option>
+  </select>
+
+  <input id="date" type="datetime-local">
+  <textarea id="reason" placeholder="Reason"></textarea>
+
+  <button onclick="bookAppointment()">Book</button>
+
+  <h3>My Appointments</h3>
+  <table border="1" width="100%">
+    <thead>
+      <tr>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Reason</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="appointmentsTable"></tbody>
+  </table>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
